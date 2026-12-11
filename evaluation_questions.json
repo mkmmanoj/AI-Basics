@@ -1,0 +1,19 @@
+
+[
+  {
+    "question": "How many paid leave days do full-time employees get?",
+    "expected_doc_ids": ["leave-001"]
+  },
+  {
+    "question": "How soon must employees submit travel expense reports?",
+    "expected_doc_ids": ["travel-001"]
+  },
+  {
+    "question": "What security measures are required for company laptops?",
+    "expected_doc_ids": ["it-001"]
+  },
+  {
+    "question": "Does Acme Technologies provide free international relocation benefits?",
+    "expected_doc_ids": []
+  }
+]
